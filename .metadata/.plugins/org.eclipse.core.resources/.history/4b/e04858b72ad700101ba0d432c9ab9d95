@@ -1,0 +1,11 @@
+package somethin;
+public class arm {
+	public static void main(String[] args) {
+		int a,b;
+		a='b';
+		b=a+('A');
+		System.out.print(a);
+		System.out.print(b);
+	}
+}
+

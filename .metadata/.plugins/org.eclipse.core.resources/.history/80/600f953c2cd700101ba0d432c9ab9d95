@@ -1,0 +1,9 @@
+package somethin;
+public class arm {
+	public static void main(String[] args) {
+		String a="akbk";
+		char b= 'd';
+		System.out.print(a);
+	}
+}
+

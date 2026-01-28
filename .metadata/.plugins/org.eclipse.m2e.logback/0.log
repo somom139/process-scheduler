@@ -1,0 +1,15 @@
+2024-09-17 19:56:54,678 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2024-09-17 21:06:41,907 [Start Help Server] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 22.0.2+9
+2024-09-17 21:06:42,153 [Start Help Server] INFO  o.e.j.server.handler.ContextHandler - Started oeje8n.ContextHandler$CoreContextHandler@7dc877df{/help,/help,b=null,a=AVAILABLE,h=oeje8n.ContextHandler$CoreContextHandler$CoreToNestedHandler@4a1201b9{STARTED}}
+2024-09-17 21:06:42,156 [Start Help Server] INFO  o.e.j.s.DefaultSessionIdManager - Session workerName=node0
+2024-09-17 21:06:42,259 [Start Help Server] INFO  o.e.jetty.server.AbstractConnector - Started ServerConnector@4b26200e{HTTP/1.1, (http/1.1)}{127.0.0.1:57153}
+2024-09-17 21:06:42,282 [Start Help Server] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@2b03d397{STARTING}[12.0.12,sto=0] @4307898ms
+2024-09-17 21:06:44,399 [qtp494629422-190] INFO  o.e.j.e.nested.ContextHandler._help - Warning: No org.apache.tomcat.JarScanner set in ServletContext. Falling back to default JarScanner implementation.
+2024-09-17 21:06:47,094 [qtp494629422-190] INFO  o.e.j.e.nested.ContextHandler._help - Warning: No org.apache.tomcat.JarScanner set in ServletContext. Falling back to default JarScanner implementation.
+2024-09-17 21:11:39,115 [Stop Help Server] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@2b03d397{STOPPING}[12.0.12,sto=0]
+2024-09-17 21:11:39,155 [Stop Help Server] INFO  o.e.jetty.server.AbstractConnector - Stopped ServerConnector@4b26200e{HTTP/1.1, (http/1.1)}{127.0.0.1:0}
+2025-11-27 13:01:42,489 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2025-11-27 13:01:46,726 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2025-12-12 12:43:46,256 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2025-12-12 12:43:49,833 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2026-01-28 20:51:32,723 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.

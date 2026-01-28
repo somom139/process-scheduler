@@ -1,0 +1,8 @@
+public class arm {
+	public static void main(String[] args) {
+		int a,b;
+		a='b';
+		System.out.print(a);
+	}
+}
+
